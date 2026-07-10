@@ -1,0 +1,236 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Pravin Kumar",
+      "email": "admin@pravin.dev",
+      "passwordHash": "$2a$10$K4sSgbJ9E4e.cTrWJEtL5.8JSy5wb9HyMhSxrir.i.g0DGwF4psbm",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "pr",
+      "email": "1@1",
+      "passwordHash": "$2a$10$7xhsr1YisUme61T3tlhVlOVSe/o6n9M5l8GKaCUd4LavBeKiXObbe",
+      "role": "admin"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "emoji": "🚗",
+      "title": "V-C-L: Voice-Controlled To-Do List",
+      "desc": "Developed a voice-driven task management application using Python,\nHTML, Google Speech-to-Text API, and MongoDB.\nEnabled hands-free task creation, listing, and deletion to improve\naccessibility and real-time task management.",
+      "category": "web",
+      "tags": [
+        "HTML",
+        "Google Speech-to-Text API",
+        "MongoDB."
+      ],
+      "link": "https://github.com/Pravinkumar-2/Web-Technology/tree/main/mini-project-10/voxi-tom",
+      "image": "images/v-c-l.png"
+    },
+    {
+      "id": 2,
+      "emoji": "📊",
+      "title": "ResumeForge-Resume Builder Web Application",
+      "desc": "Developed a full-stack resume builder web application using HTML,\nCSS, JavaScript (frontend) and Python FastAPI (backend)\nImplemented user authentication (register/login) with REST API,\nstoring user and resume data in CSV-based storage using pandas\nBuilt a multi-page UI including dashboard, template selector, live\nresume editor, and settings page with a consistent design system\nDesigned an interactive resume editor with real-time preview, theme\ncolor customization, and PDF download functionality\nIntegrated local storage for session management and resume state\npersistence across pages\nEnabled full CRUD operations on resumes (create, edit, delete) with\nbackend sync via fetch API calls",
+      "category": "web",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "SQL"
+      ],
+      "link": "https://github.com/Pravinkumar-2/resume-builder-using-html-css-python/blob/main/finial%20screensort.pdf",
+      "image": "images/resume-builder.png"
+    },
+    {
+      "id": 3,
+      "emoji": "🤖",
+      "title": "AI Chatbot",
+      "desc": "AI chatbot using NLP for smart conversations.n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nnnnn\nnnnn\nnnnnnnnnnnnnnn\n\n\n\n\n\n\n\n\n\nnnnnnnnnn\nNnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn hello",
+      "category": "ai",
+      "tags": [
+        "Python",
+        "NLP",
+        "TensorFlow"
+      ],
+      "link": "#",
+      "image": "images/chatbot.png"
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "emoji": "⚛️",
+      "name": "React JS",
+      "pct": 85,
+      "image": "images/react.png"
+    },
+    {
+      "id": 2,
+      "emoji": "🟩",
+      "name": "Node.js",
+      "pct": 80,
+      "image": "images/node.png"
+    },
+    {
+      "id": 3,
+      "emoji": "🎨",
+      "name": "HTML / CSS",
+      "pct": 95,
+      "image": "images/html.png"
+    },
+    {
+      "id": 4,
+      "emoji": "📜",
+      "name": "JavaScript",
+      "pct": 88,
+      "image": "images/javascript.png"
+    },
+    {
+      "id": 5,
+      "emoji": "🍃",
+      "name": "MongoDB",
+      "pct": 75,
+      "image": "images/mongodb.png"
+    },
+    {
+      "id": 6,
+      "emoji": "🐍",
+      "name": "Python",
+      "pct": 85,
+      "image": "images/python.png"
+    },
+    {
+      "id": 7,
+      "image": "images/julia.png",
+      "name": "Julia programming language",
+      "pct": 70
+    },
+    {
+      "id": 8,
+      "image": "images/ml.png",
+      "name": "Machine Learning  (Fundamentals)",
+      "pct": 45
+    }
+  ],
+  "blog": [
+    {
+      "id": 1,
+      "emoji": "📝",
+      "date": "March 2026",
+      "title": "Getting Started with React.js",
+      "excerpt": "React.js is one of the most popular JavaScript libraries for building fast and interactive user interfaces. This article introduces the fundamentals of components, props, and state management.\n\n",
+      "image": "images/react.png"
+    },
+    {
+      "id": 2,
+      "emoji": "⚡",
+      "date": "March 2026",
+      "title": "Building REST APIs Using Node.js",
+      "excerpt": "REST APIs are the backbone of modern web applications. Learn how to create scalable APIs using Express.js and connect them to MongoDB.\n\n",
+      "image": "images/node.png"
+    },
+    {
+      "id": 3,
+      "emoji": "🚀",
+      "date": "April 2026",
+      "title": "Introduction to Machine Learning",
+      "excerpt": "Machine Learning allows computers to learn patterns from data and make predictions. This article covers supervised learning, unsupervised learning, and real-world applications.",
+      "image": "images/ml.png"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "name": "pravin",
+      "email": "pravinkumar.s.2024.aiml@rajalakshmi.edu.in",
+      "subject": "greeting",
+      "message": "hiii",
+      "receivedAt": "2026-07-06T07:26:01.961Z"
+    },
+    {
+      "id": 2,
+      "name": "pravin",
+      "email": "spravinkumar060@gmail.com",
+      "subject": "greetings",
+      "message": "hii",
+      "receivedAt": "2026-07-09T13:30:42.532Z"
+    },
+    {
+      "id": 3,
+      "name": "API Tester",
+      "email": "api@test.local",
+      "subject": "API E2E",
+      "message": "Hello from API test",
+      "receivedAt": "2026-07-09T13:34:51.446Z"
+    },
+    {
+      "id": 4,
+      "name": "API Tester 2",
+      "email": "api2@test.local",
+      "subject": "API E2E 2",
+      "message": "Hello from API test 2",
+      "receivedAt": "2026-07-09T13:38:48.973Z"
+    },
+    {
+      "id": 5,
+      "name": "API Tester 3",
+      "email": "api3@test.local",
+      "subject": "API E2E 3",
+      "message": "Hello from API test 3",
+      "receivedAt": "2026-07-09T13:41:03.494Z"
+    },
+    {
+      "id": 6,
+      "name": "pravinkumar",
+      "email": "spravinkumar060@gmail.com",
+      "subject": "greeting",
+      "message": "how are you",
+      "receivedAt": "2026-07-09T14:03:51.950Z"
+    },
+    {
+      "id": 7,
+      "name": "pravinkumar",
+      "email": "spravinkumar060@gmail.com",
+      "subject": "greeting",
+      "message": "how are you",
+      "receivedAt": "2026-07-09T14:03:55.248Z"
+    },
+    {
+      "id": 8,
+      "name": "pravinkumar",
+      "email": "spravinkumar060@gmail.com",
+      "subject": "greeting",
+      "message": "how are you",
+      "receivedAt": "2026-07-09T14:03:56.202Z"
+    },
+    {
+      "id": 9,
+      "name": "pravinkumar",
+      "email": "spravinkumar060@gmail.com",
+      "subject": "greeting",
+      "message": "how are you",
+      "receivedAt": "2026-07-09T14:03:57.920Z"
+    },
+    {
+      "id": 10,
+      "name": "pravinkumar",
+      "email": "spravinkumar060@gmail.com",
+      "subject": "greeting",
+      "message": "how are you",
+      "receivedAt": "2026-07-09T14:04:02.204Z"
+    },
+    {
+      "id": 11,
+      "name": "pravin",
+      "email": "spravinkumar060@gmail.com",
+      "subject": "greeting",
+      "message": "hii",
+      "receivedAt": "2026-07-09T14:09:43.813Z"
+    }
+  ]
+}
