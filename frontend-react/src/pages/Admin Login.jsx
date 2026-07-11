@@ -20,7 +20,7 @@ export default function Login() {
     try {
       if (isSignup) {
         await CMS.register(form);
-        alert('Account created! Please use Admin Login.');
+        alert('Account created! The first registered account receives admin access.');
         setIsSignup(false);
         return;
       }
@@ -71,7 +71,7 @@ export default function Login() {
           </a>
         </p>
 
-        <div className="demo-hint">Demo Admin Login → <b>admin@pravin.dev</b> / <b>admin123</b></div>
+        <div className="demo-hint">On a fresh deployment, create the first account here to initialize the administrator.</div>
       </div>
     </div>
   );
