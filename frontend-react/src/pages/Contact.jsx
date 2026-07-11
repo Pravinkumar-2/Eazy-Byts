@@ -27,19 +27,19 @@ export default function Contact() {
           <div className="social-row">
             <span>Follow Me</span>
             <div className="social-icons">
-              <a href="https://github.com/Pravinkumar-2" title="GitHub"><img src="images/github.png" alt="GitHub" /></a>
-              <a href="https://www.linkedin.com/in/pravinkumar-s-117b5832a/" title="LinkedIn"><img src="images/linked in.png" alt="LinkedIn" /></a>
-              <a href="mailto:spravinkumar060@gmail.com" title="Gmail"><img src="images/gmail .png" alt="Gmail" /></a>
-              <a href="#" title="Instagram"><img src="images/instagram.webp" alt="Instagram" /></a>
+              <a href="https://github.com/Pravinkumar-2" title="GitHub"><img src="/images/github.png" alt="GitHub" /></a>
+              <a href="https://www.linkedin.com/in/pravinkumar-s-117b5832a/" title="LinkedIn"><img src="/images/linked in.png" alt="LinkedIn" /></a>
+              <a href="mailto:spravinkumar060@gmail.com" title="Gmail"><img src="/images/gmail .png" alt="Gmail" /></a>
+              <a href="#" title="Instagram"><img src="/images/instagram.webp" alt="Instagram" /></a>
             </div>
             </div>
             <br></br>
       <div className="contact-grid">
         <div className="contact-info-card">
-          <div className="row"><div className="emoji"><img src="images/gmail .png" alt="gmail" /></div><div><h4>Email</h4><p>spravinkumar060@gmail.com</p></div></div>
-          <div className="row"><div className="emoji"><img src="images/location.webp" alt="Location" /></div><div><h4>Location</h4><p>Chennai, India</p></div></div>
-          <div className="row"><div className="emoji"><img src="images/phone.png" alt="Phone" /></div><div><h4>Phone</h4><p>+91 95003-87424</p></div></div>
-          <div className="row"><div className="emoji"><img src="images/lets.png" alt="Chat" /></div><div><h4>Let's Talk</h4><p>Open to freelance work & full-time roles.</p></div></div>
+          <div className="row"><div className="emoji"><img src="/images/gmail .png" alt="gmail" /></div><div><h4>Email</h4><p>spravinkumar060@gmail.com</p></div></div>
+          <div className="row"><div className="emoji"><img src="/images/location.webp" alt="Location" /></div><div><h4>Location</h4><p>Chennai, India</p></div></div>
+          <div className="row"><div className="emoji"><img src="/images/phone.png" alt="Phone" /></div><div><h4>Phone</h4><p>+91 95003-87424</p></div></div>
+          <div className="row"><div className="emoji"><img src="/images/lets.png" alt="Chat" /></div><div><h4>Let's Talk</h4><p>Open to freelance work & full-time roles.</p></div></div>
         </div>
 
         <div className="form-card">

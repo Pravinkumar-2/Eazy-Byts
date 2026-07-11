@@ -21,14 +21,14 @@ export default function About() {
           </ul>
           <a href="#" className="btn btn-primary">⬇ Download Resume</a>
         </div>
-        <div className="about-photo"><img src="images/about-1.png" alt="About Me" /></div>
+        <div className="about-photo"><img src="/images/about-1.png" alt="About Me" /></div>
       </div>
 
       <div className="stat-row">
-        <div className="stat-card"><div className="emoji"><img src="images/Project-icon.png" alt="Projects" /></div><div className="num">12+</div><div className="label">Projects</div></div>
-        <div className="stat-card"><div className="emoji"><img src="images/Technology.png" alt="Technologies" /></div><div className="num">10+</div><div className="label">Technologies</div></div>
-        <div className="stat-card"><div className="emoji"><img src="images/certificate.png" alt="Certifications" /></div><div className="num">5+</div><div className="label">Certifications</div></div>
-        <div className="stat-card"><div className="emoji"><img src="images/hackathon-icon.png" alt="Hackathons" /></div><div className="num">3+</div><div className="label">Hackathons</div></div>
+        <div className="stat-card"><div className="emoji"><img src="/images/Project-icon.png" alt="Projects" /></div><div className="num">12+</div><div className="label">Projects</div></div>
+        <div className="stat-card"><div className="emoji"><img src="/images/Technology.png" alt="Technologies" /></div><div className="num">10+</div><div className="label">Technologies</div></div>
+        <div className="stat-card"><div className="emoji"><img src="/images/certificate.png" alt="Certifications" /></div><div className="num">5+</div><div className="label">Certifications</div></div>
+        <div className="stat-card"><div className="emoji"><img src="/images/hackathon-icon.png" alt="Hackathons" /></div><div className="num">3+</div><div className="label">Hackathons</div></div>
       </div>
     </section>
   );

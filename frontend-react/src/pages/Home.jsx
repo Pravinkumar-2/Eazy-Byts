@@ -28,10 +28,10 @@ export default function Home() {
           <div className="social-row">
             <span>Follow Me</span>
             <div className="social-icons">
-              <a href="https://github.com/Pravinkumar-2" title="GitHub"><img src="images/github.png" alt="GitHub" /></a>
-              <a href="https://www.linkedin.com/in/pravinkumar-s-117b5832a/" title="LinkedIn"><img src="images/linked in.png" alt="LinkedIn" /></a>
-              <a href="mailto:spravinkumar060@gmail.com" title="Gmail"><img src="images/gmail .png" alt="Gmail" /></a>
-              <a href="#" title="Instagram"><img src="images/instagram.webp" alt="Instagram" /></a>
+              <a href="https://github.com/Pravinkumar-2" title="GitHub"><img src="/images/github.png" alt="GitHub" /></a>
+              <a href="https://www.linkedin.com/in/pravinkumar-s-117b5832a/" title="LinkedIn"><img src="/images/linked in.png" alt="LinkedIn" /></a>
+              <a href="mailto:spravinkumar060@gmail.com" title="Gmail"><img src="/images/gmail .png" alt="Gmail" /></a>
+              <a href="#" title="Instagram"><img src="/images/instagram.webp" alt="Instagram" /></a>
             </div>
           </div>
         </div>

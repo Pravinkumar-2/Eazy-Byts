@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import { CMS } from '../api';
 import { useAuth } from '../AuthContext.jsx';
 import ItemModal from '../components/ItemModal.jsx';
-import Updates from '../updates';
 import UpdateToast from '../components/UpdateToast.jsx';
 
 const PANELS = [
@@ -52,7 +51,7 @@ export default function Admin() {
     const [p, s, b] = await Promise.all([CMS.getProjects(), CMS.getSkills(), CMS.getBlog()]);
     setProjects(p); setSkills(s); setBlog(b);
     try {
-      const msgs = await fetch('http://localhost:5000/api/contact', {
+      const msgs = await fetch('/api/contact', {
         headers: { Authorization: `Bearer ${token}` }
       }).then(r => (r.ok ? r.json() : []));
       setMessages(Array.isArray(msgs) ? msgs : []);
@@ -62,32 +61,6 @@ export default function Admin() {
   }, [token]);
 
   useEffect(() => { refresh(); }, [refresh]);
-
-  // connect to realtime updates and show admin toasts
-  useEffect(() => {
-    let unsubUpdates;
-    let conn;
-    async function initUpdates() {
-      try {
-        const resp = await fetch('http://localhost:5000/api/updates/token', { headers: { Authorization: `Bearer ${token}` } });
-        if (!resp.ok) return;
-        const data = await resp.json();
-        conn = await Updates.connectWithToken(data.token);
-        unsubUpdates = Updates.subscribe('*', (evt) => {
-          const msg = `${evt.resource} ${evt.action}`;
-          window.dispatchEvent(new CustomEvent('cms:update', { detail: { msg, evt } }));
-          refresh();
-        });
-      } catch (e) {
-        console.warn('Realtime init failed', e);
-      }
-    }
-    if (token) initUpdates();
-    return () => {
-      if (unsubUpdates && typeof unsubUpdates === 'function') unsubUpdates();
-      if (conn && conn.disconnect) conn.disconnect();
-    };
-  }, [token, refresh]);
 
   function handleLogout() {
     logout();
@@ -104,6 +77,7 @@ export default function Admin() {
       }
       setModal(null);
       refresh();
+      window.dispatchEvent(new CustomEvent('cms:update', { detail: { msg: `${resource} saved`, evt: { resource, action: 'saved' } } }));
     } catch (err) {
       console.error('Failed to save item', err);
       window.alert(err?.message || 'Failed to save item');
@@ -115,6 +89,7 @@ export default function Admin() {
     try {
       await CMS.deleteItem(resource, id, token);
       refresh();
+      window.dispatchEvent(new CustomEvent('cms:update', { detail: { msg: `${resource} deleted`, evt: { resource, action: 'deleted' } } }));
     } catch (err) {
       console.error('Failed to delete item', err);
       window.alert(err?.message || 'Failed to delete item');
@@ -147,10 +122,10 @@ export default function Admin() {
             <div className="admin-panel active">
               <div className="admin-header"><h2>Welcome back, {user?.name || 'Admin'} 👋</h2></div>
               <div className="admin-stats">
-                <div className="stat-card"><div className="emoji"><img src="images/Project-icon.png" alt="Project" /></div><div className="num">{projects.length}</div><div className="label">Projects</div></div>
-                <div className="stat-card"><div className="emoji"><img src="images/Technology.png" alt="Skill" /></div><div className="num">{skills.length}</div><div className="label">Skills</div></div>
-                <div className="stat-card"><div className="emoji"><img src="images/resume-builder.png" alt="Blog Post" /></div><div className="num">{blog.length}</div><div className="label">Blog Posts</div></div>
-                <div className="stat-card"><div className="emoji"><img src="images/message.png" alt="Message" /></div><div className="num">{messages.length}</div><div className="label">Messages</div></div>
+                <div className="stat-card"><div className="emoji"><img src="/images/Project-icon.png" alt="Project" /></div><div className="num">{projects.length}</div><div className="label">Projects</div></div>
+                <div className="stat-card"><div className="emoji"><img src="/images/Technology.png" alt="Skill" /></div><div className="num">{skills.length}</div><div className="label">Skills</div></div>
+                <div className="stat-card"><div className="emoji"><img src="/images/resume-builder.png" alt="Blog Post" /></div><div className="num">{blog.length}</div><div className="label">Blog Posts</div></div>
+                <div className="stat-card"><div className="emoji"><img src="/images/message.png" alt="Message" /></div><div className="num">{messages.length}</div><div className="label">Messages</div></div>
               </div>
               <p style={{ color: 'var(--text-dim)', fontSize: '.9rem' }}>
                 Use the sidebar to manage your portfolio's dynamic content. All changes are saved through the REST API and reflect instantly on the live site.
